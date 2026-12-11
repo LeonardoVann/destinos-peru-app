@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "545586744039",
+    "project_id": "agenciaviajes-leonardo",
+    "storage_bucket": "agenciaviajes-leonardo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545586744039:android:283295d4b22252e9e03042",
+        "android_client_info": {
+          "package_name": "com.example.clase04"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8kFNB7ibI8nWB99eYKPQxo8zMe1tXsNQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

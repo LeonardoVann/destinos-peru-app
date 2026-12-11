@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_registro_verde_gradiente"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true"
+    tools:context=".RegistroActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingHorizontal="22dp"
+        android:paddingTop="56dp"
+        android:paddingBottom="32dp">
+
+        <FrameLayout
+            android:layout_width="156dp"
+            android:layout_height="156dp"
+            android:layout_marginBottom="20dp"
+            android:background="@drawable/bg_glass_card_verde"
+            android:elevation="6dp"
+            android:padding="6dp">
+
+            <ImageView
+                android:id="@+id/imageView2"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="Logo Destinos Perú"
+                android:scaleType="centerCrop"
+                app:srcCompat="@drawable/logo_destinos" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/txtCrear"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:fontFamily="sans-serif-medium"
+            android:letterSpacing="0.06"
+            android:text="CREAR CUENTA"
+            android:textAlignment="center"
+            android:textColor="#1B5E20"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_glass_card_verde"
+            android:elevation="4dp"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <EditText
+                android:id="@+id/txtNombres"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:backgroundTint="#2E7D32"
+                android:fontFamily="sans-serif"
+                android:hint="Coloca tus Nombres"
+                android:inputType="textPersonName|textCapWords"
+                android:paddingVertical="10dp"
+                android:textColor="#1B5E20"
+                android:textColorHint="#689F38" />
+
+            <EditText
+                android:id="@+id/txtCorreo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:backgroundTint="#2E7D32"
+                android:fontFamily="sans-serif"
+                android:hint="Coloca tu Correo"
+                android:inputType="textEmailAddress"
+                android:paddingVertical="10dp"
+                android:textColor="#1B5E20"
+                android:textColorHint="#689F38" />
+
+            <EditText
+                android:id="@+id/txtPassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:backgroundTint="#2E7D32"
+                android:fontFamily="sans-serif"
+                android:hint="Coloca tu Password"
+                android:inputType="textPassword"
+                android:paddingVertical="10dp"
+                android:textColor="#1B5E20"
+                android:textColorHint="#689F38" />
+
+            <EditText
+                android:id="@+id/txtConfirmarPassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="18dp"
+                android:backgroundTint="#2E7D32"
+                android:fontFamily="sans-serif"
+                android:hint="Confirmar Password"
+                android:inputType="textPassword"
+                android:paddingVertical="10dp"
+                android:textColor="#1B5E20"
+                android:textColorHint="#689F38" />
+
+            <Button
+                android:id="@+id/cmdRegistrar"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:backgroundTint="#2E7D32"
+                android:fontFamily="sans-serif-medium"
+                android:letterSpacing="0.08"
+                android:text="REGISTRARSE"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/txtVolver"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:fontFamily="sans-serif-medium"
+            android:letterSpacing="0.05"
+            android:text="VOLVER A LOGIN"
+            android:textAlignment="center"
+            android:textColor="#2E7D32"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_inicio"
+            android:icon="@drawable/home"
+            android:title="Inicio" />
+
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/home"
+            android:title="Destinos" />
+
+        <item
+            android:id="@+id/nav_reservas"
+            android:icon="@drawable/cart"
+            android:title="Mis Reservas" />
+
+        <item
+            android:id="@+id/nav_mapa"
+            android:icon="@drawable/contact"
+            android:title="Mapa de Destinos" />
+    </group>
+
+    <item android:title="">
+        <menu>
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@drawable/close"
+                android:title="Cerrar Sesión" />
+        </menu>
+    </item>
+
+</menu>
